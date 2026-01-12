@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>夢想紀錄生活｜張子韋</title>
+  <meta name="description" content="夢想紀錄生活－分享目標、生活與成長歷程的個人網站" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family:'Noto Sans TC', sans-serif; background:#f9fafb; color:#1f2937; }
+    header { background:linear-gradient(135deg,#6366f1,#60a5fa); color:#fff; padding:80px 20px; text-align:center; }
+    header h1 { font-size:42px; margin-bottom:10px; }
+    header p { font-size:18px; opacity:.95; }
+    nav { position:sticky; top:0; background:#fff; box-shadow:0 2px 8px rgba(0,0,0,.06); }
+    nav ul { display:flex; justify-content:center; list-style:none; margin:0; padding:10px; flex-wrap:wrap; }
+    nav li { margin:0 12px; }
+    nav a { text-decoration:none; color:#374151; font-weight:500; }
+    section { max-width:1100px; margin:80px auto; padding:0 20px; }
+    section h2 { font-size:30px; margin-bottom:20px; position:relative; }
+    section h2::after { content:''; width:60px; height:4px; background:#6366f1; display:block; margin-top:10px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:24px; }
+    .card { background:#fff; padding:24px; border-radius:16px; box-shadow:0 10px 25px rgba(0,0,0,.06); }
+    .progress { background:#e5e7eb; border-radius:8px; overflow:hidden; height:10px; margin-top:10px; }
+    .progress span { display:block; height:100%; background:#6366f1; }
+    footer { background:#111827; color:#9ca3af; text-align:center; padding:30px; }
+    footer p { margin:6px 0; }
+    .gallery img { width:100%; border-radius:14px; }
+    form input, form textarea { width:100%; padding:12px; margin-bottom:12px; border-radius:8px; border:1px solid #d1d5db; }
+    form button { background:#6366f1; color:#fff; border:none; padding:12px 24px; border-radius:999px; cursor:pointer; }
+  </style>
+</head>
+<body>
+
+<header id="home">
+  <h1>夢想紀錄生活</h1>
+  <p>記錄目標、分享生活、累積成長的每一步</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#about">關於本站</a></li>
+    <li><a href="#dreams">我的夢想</a></li>
+    <li><a href="#life">生活紀錄</a></li>
+    <li><a href="#gallery">相簿</a></li>
+    <li><a href="#contact">聯絡我</a></li>
+  </ul>
+</nav>
+
+<section id="about">
+  <h2>關於本站</h2>
+  <p>我是資管系學生張子韋，這個網站用來記錄我的人生目標與生活歷程，希望透過文字與影像，將抽象的夢想轉化為具體行動，並持續自我成長。</p>
+</section>
+
+<section id="dreams">
+  <h2>我的夢想</h2>
+  <div class="grid">
+    <div class="card"><h3>短期目標</h3><p>提升專業技能、完成課業專案</p><div class="progress"><span style="width:70%"></span></div></div>
+    <div class="card"><h3>中期目標</h3><p>累積實務經驗、建立作品集</p><div class="progress"><span style="width:45%"></span></div></div>
+    <div class="card"><h3>長期目標</h3><p>成為能影響他人的專業人才</p><div class="progress"><span style="width:20%"></span></div></div>
+  </div>
+</section>
+
+<section id="life">
+  <h2>生活紀錄</h2>
+  <div class="grid">
+    <div class="card"><h3>旅遊記錄</h3><p>用照片與文字記錄走過的城市。</p></div>
+    <div class="card"><h3>作品分享</h3><p>課程與個人專案成果展示。</p></div>
+    <div class="card"><h3>心情日記</h3><p>記錄當下想法與成長反思。</p></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>相簿</h2>
+  <div class="grid gallery">
+    <img src="https://picsum.photos/400/300?1" />
+    <img src="https://picsum.photos/400/300?2" />
+    <img src="https://picsum.photos/400/300?3" />
+  </div>
+</section>
+
+<section id="contact">
+  <h2>聯絡我</h2>
+  <form>
+    <input type="text" placeholder="姓名" />
+    <input type="email" placeholder="Email" />
+    <textarea rows="4" placeholder="留言內容"></textarea>
+    <button type="button">送出</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 張子韋｜夢想紀錄生活</p>
+  <p>Department of Information Management</p>
+</footer>
+
+</body>
+</html>
